@@ -1,4 +1,4 @@
-# Schnittstellen
+
 
 ## "UI" zu "SEARCH-Extrahieren"
 Das UI (im Moment WebViewDelegate) übergibt zwei Strings an den das SEARCH-Extrahieren (SechManager). Diese zwei Strings enthalten den HTML-Head und HTML-Body der aktuellen Seite. Das SEARCH-Extrahieren erstellt ein Array mit Search-Objekten des Strings.
