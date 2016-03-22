@@ -1,2 +1,3 @@
+- Benennung auf ENGLISCH
 - Camelcase-Schreibweise
-- Kommentare auf Englisch
+- Kommentare im Code auf ENGLISCH
