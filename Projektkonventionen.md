@@ -1,0 +1,2 @@
+- Issues werden auf DEUTSCH erstellt und beantwortet
+- Dokumentation auf DEUTSCH
