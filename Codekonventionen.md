@@ -1,3 +1,4 @@
 - Benennung auf ENGLISCH
 - Camelcase-Schreibweise
 - Kommentare im Code auf ENGLISCH
+- Klassennamen im Plural sind Container
