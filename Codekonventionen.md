@@ -1,0 +1,2 @@
+- Camelcase-Schreibweise
+- Kommentare auf Englisch
