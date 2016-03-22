@@ -5,3 +5,5 @@ Um das geplanter als letztes Semester anzugehen schlage ich vor zuerst eine Glie
 
 Disskussionsanstoß:
 Dient das Wiki eher als Grundlage für die Dokumentation, oder als Diskussionsplattform für größere Themen? (für die das kommentieren in Issues in eine Spamflut enden würde)
+
+Sprache im Wiki ist Deutsch.
