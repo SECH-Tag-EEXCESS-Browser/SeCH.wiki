@@ -1,5 +1,19 @@
 Was ist was und wozu? Eine Erklärung:
 
 - SeCH: Grundidee
-- SeaRCH: Aktuelle Umsetzung
-- SeaCH: veraltet (jetzt SeaRCH)
+Browser ergänzt selbständig auf Grund von "Magie" Texte um passende Hyperlinks
+    S-elf 
+    E-mbedding 
+    C-haracteristic 
+    H-yperlinks
+
+- SeARCH: Aktuelle Umsetzung
+Erste Form der "Magie", die Links werden auf Grund der vom Seitenautor verwendeten Micro-Formats (SEARCH-Tags) generiert
+    S-elf
+    E-mbedding
+    A-nnotation
+    R-elated
+    C-haracteristic
+    H-yperlinks
+
+- SeACH: veraltet (jetzt SeaRCH)
