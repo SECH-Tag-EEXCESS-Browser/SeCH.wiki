@@ -1,13 +1,13 @@
 Was ist was und wozu? Eine Erklärung:
 
-- SeCH: Grundidee
+# SeCH: Grundidee
 Browser ergänzt selbständig auf Grund von "Magie" Texte um passende Hyperlinks
 * S-elf 
 * E-mbedding 
-* C-haracteristic 
+* C-haracteristic
 * H-yperlinks
 
-- SeARCH: Aktuelle Umsetzung
+# SeARCH: Aktuelle Umsetzung
 Erste Form der "Magie", die Links werden auf Grund der vom Seitenautor verwendeten Micro-Formats (SEARCH-Tags) generiert
 * S-elf
 * E-mbedding
@@ -16,4 +16,4 @@ Erste Form der "Magie", die Links werden auf Grund der vom Seitenautor verwendet
 * C-haracteristic
 * H-yperlinks
 
-- SeACH: veraltet (jetzt SeaRCH)
+# SeACH: veraltet (jetzt SeaRCH)
