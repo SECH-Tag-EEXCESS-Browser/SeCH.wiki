@@ -1,4 +1,4 @@
-![Diagramm Stand 22.03.2016 (2)](https://raw.githubusercontent.com/SECH-Tag-EEXCESS-Browser/SeCH/dev-april/tmp/Architektur%28Stand%2022.03.2016%20%282%29%29.png)
+![Diagramm Stand 22.03.2016 (2)](https://github.com/SECH-Tag-EEXCESS-Browser/SeCH/blob/dev-april/tmp/Architektur%28Stand%2029.03.2016%29.png)
 Erstellt anhand der Grafik tmp/Architektur(Stand 22.03.2016).png
 
 ## "UI" zu "SEARCH-Extrahieren"
