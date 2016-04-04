@@ -19,5 +19,6 @@ Da die SeCH-Elemente ja "in Echtzeit" erkannt und als spezieller Anker dargestel
 
 Diese beiden Handlungsstränge laufen parallel ab und müssen durch eine entsprechende Software-Architektur unterstützt werden, dafür ist eine reine Pipelining-Architektur nicht zweckmäßig. Für die Umsetzung der Parallelität ist in diesem Fall eine hieratische Controller-Struktur sinnvoller.
 
-##Grundarchitektur
+##Grundarchitektur der Controller
 
+![Grundarchitektur](https://github.com/SECH-Tag-EEXCESS-Browser/SeCH/blob/dev-april/tmp/grobArchitektur.png)
