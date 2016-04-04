@@ -21,4 +21,4 @@ Diese beiden Handlungsstränge laufen parallel ab und müssen durch eine entspre
 
 ##Grundarchitektur der Controller
 
-![Grundarchitektur](https://github.com/SECH-Tag-EEXCESS-Browser/SeCH/blob/dev-april/tmp/grobArchitektur.png)
+![Grundarchitektur](https://github.com/SECH-Tag-EEXCESS-Browser/SeCH/blob/dev-april/tmp/Architektur/grobArchitektur.png)
