@@ -6,10 +6,8 @@ Tutorial im GitHub Desktop: (Menü->Help->Tutorial starten und durchklicken)
 ### Die aktuellen Zweige sind:
 
 master (der "alte Stand")
-
 dev-april (aktueller Entwicklungs Zweig)
 
-geplant:
-
+####geplant:
 dev-mai (post cologne Zweig)
 ui-wow (eigener UI Entwicklungszweig)
