@@ -1,5 +1,5 @@
 GitHub Flow siehe: https://guides.github.com/introduction/flow/  
-Tutorial im GitHub Desktop: (Menü->Help->Tutorial starten und durchklicken)
+Tutorial im GitHub Desktop: (Menü->Help->Tutorial)
 
 ### Die aktuellen Zweige sind:
 master (der "alte Stand")  
