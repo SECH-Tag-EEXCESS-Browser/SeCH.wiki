@@ -5,7 +5,7 @@ Tutorial im GitHub Desktop: (Menü->Help->Tutorial starten und durchklicken)
 
 ### Die aktuellen Zweige sind:
 
-master (der "alte Stand")
+master (der "alte Stand")  
 dev-april (aktueller Entwicklungs Zweig)
 
 ####geplant:
