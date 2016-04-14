@@ -16,4 +16,8 @@ Erste Form der "Magie", die Links werden auf Grund der vom Seitenautor verwendet
 * C-haracteristic
 * H-yperlinks
 
-# SeACH: veraltet (jetzt SeaRCH)
+# SeACH: veraltet (jetzt SeARCH)
+
+# Schreibweisen:
+Im Wort: xyzSEARCH  
+Zu Beginn des Worts: searchXyz
