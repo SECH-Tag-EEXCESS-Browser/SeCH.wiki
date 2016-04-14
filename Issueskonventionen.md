@@ -1,0 +1,8 @@
+- werden auf DEUTSCH erstellt und beantwortet
+- werden erstmal nicht assigned
+- sammeln sich in "New Issues"
+- werden vom Projektmanager dann priorisiert und ins "Back Log" bzw. weiter ins "To Do" verschoben
+- aus dem "To Do" holen sich die Teammitglieder ein Issue, assignen es sich selbst und verschieben es in "In Progress"
+- wenn die Teammitglieder ihr "In Progress" Issue abgeschlossen haben testen sie es.
+- wenn es getestet ist verschieben sie es in "Done" zum Review
+- anschließend holen sie sich ein neues Issue aus "To Do"
