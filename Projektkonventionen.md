@@ -1,3 +1,2 @@
-- Issues werden auf DEUTSCH erstellt und beantwortet
 - Dokumentation auf DEUTSCH
 - Bilder werden, soweit möglich, mit https://www.draw.io gezeichnet. Source und PNG kommen erst Mal ins tmp-Verzeichnis
