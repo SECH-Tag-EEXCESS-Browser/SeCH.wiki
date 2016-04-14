@@ -3,6 +3,6 @@
 - Kommentare im Code auf ENGLISCH
 - Klassennamen im Plural sind Container
 - Eine Datei darf nicht mehrere Klassen beinhalten (ausgenommen Interfaces)
-- **CAVE!** Variablen:
+- ***CAVE!*** Variablen:
 alt->neu: id/topic->title="Thema" des Tags
 neu: index="Stelle" des Tags im HTML Code; url=Adresse der Webseite des Tags
