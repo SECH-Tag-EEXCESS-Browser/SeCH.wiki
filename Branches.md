@@ -1,10 +1,13 @@
-Welche/Wieviele Zweige benutzen wir zum entwickeln?
-Wie heissen diese?
-Hat sich jeder von Euch vertraut gemacht mit dem GitHub Flow?
-https://guides.github.com/introduction/flow/
+GitHub Flow siehe: https://guides.github.com/introduction/flow/
 
-Ich empfehle SEHR das Tutorial im GitHub Desktop (im Menü unter Help->Tutorial starten und durchklicken)
+Tutorial im GitHub Desktop: (Menü->Help->Tutorial starten und durchklicken)
 
-master (old)
-dev
-ui(cool)
+
+# Die aktuellen Zweige sind:
+
+master (der "alte Stand")
+dev-april (aktueller Entwicklungs Zweig)
+
+geplant:
+dev-mai (post cologne Zweig)
+ui-wow (eigener UI Entwicklungszweig)
