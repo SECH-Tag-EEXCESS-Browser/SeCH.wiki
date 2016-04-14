@@ -6,3 +6,4 @@
 - wenn die Teammitglieder ihr "In Progress" Issue abgeschlossen haben testen sie es.
 - wenn es getestet ist verschieben sie es in "Done" zum Review
 - anschließend holen sie sich ein neues Issue aus "To Do"
+- der Projektmanager reviewed die Issues in "Done" und schließt sie oder kommentiert, falls noch Anpassungen nötig sind.
