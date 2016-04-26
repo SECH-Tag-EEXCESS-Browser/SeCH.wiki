@@ -26,16 +26,12 @@ nicht mehr verfügbar:
 
 zu benennen wie folgt:  
 <pre>
-eexcess/  
-  //wiki  
+eexcess/    
   ddb  
   kim  
   mendeley  
-  europeana  
-  //wissenmedia  
+  europeana    
   zbw  
-  //opensearch  
-  //kierling  
   rijks  
   nauk  
   core  
