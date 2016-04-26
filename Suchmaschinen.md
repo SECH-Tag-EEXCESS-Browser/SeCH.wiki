@@ -15,7 +15,8 @@ aktuell:
 - Faroo
 
 zu benennen wie folgt:  
-<pre>eexcess/  
+<code>
+eexcess/  
   wiki  
   ddb  
   kim  
@@ -27,4 +28,5 @@ zu benennen wie folgt:
   kierling  
   rijks  
 duckduckgo  
-faroo</pre>
+faroo
+</code>
