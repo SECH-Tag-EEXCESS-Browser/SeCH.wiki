@@ -1,4 +1,4 @@
-aktuell:
+#aktuell:
 
 - EEXCESS
   - Deutsche Digitale Bibliothek
@@ -17,7 +17,7 @@ aktuell:
 - DuckDuckGo
 - Faroo
 
-nicht mehr verfügbar:
+#nicht mehr verfügbar:
 - EEXCESS
   - Wikipedia.at
   - Wissenmedia
