@@ -1,15 +1,15 @@
 aktuell:
 
 - EEXCESS
-  //- Wikipedia.at
+  -// Wikipedia.at
   - Deutsche Digitale Bibliothek
   - KIMPortal
   - Mendeley
   - Europeana
-  //- Wissenmedia
+  -// Wissenmedia
   - ZBW
-  //- Opensearch
-  //- Kierling
+  -// Opensearch
+  -// Kierling
   - Rijks Museum
   - The National Archives UK
   - CORE.ac.uk
