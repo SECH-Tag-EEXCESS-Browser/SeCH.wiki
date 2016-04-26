@@ -15,7 +15,7 @@ aktuell:
 - Faroo
 
 zu benennen wie folgt:  
-eexcess/  
+`eexcess/  
   wiki  
   ddb  
   kim  
@@ -27,4 +27,4 @@ eexcess/
   kierling  
   rijks  
 duckduckgo  
-faroo
+faroo`
