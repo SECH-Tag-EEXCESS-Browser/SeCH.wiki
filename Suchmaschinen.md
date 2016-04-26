@@ -15,16 +15,16 @@ aktuell:
 - Faroo
 
 zu benennen wie folgt:
-eexcess/
-  wiki
-  ddb
-  kim
-  mendeley
-  europeana
-  wissenmedia
-  zbw
-  opensearch
-  kierling
-  rijks
-duckduckgo
+eexcess/  
+  wiki  
+  ddb  
+  kim  
+  mendeley  
+  europeana  
+  wissenmedia  
+  zbw  
+  opensearch  
+  kierling  
+  rijks  
+duckduckgo  
 faroo
