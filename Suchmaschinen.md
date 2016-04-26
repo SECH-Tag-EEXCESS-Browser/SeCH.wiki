@@ -14,7 +14,7 @@ aktuell:
 - DuckDuckGo
 - Faroo
 
-zu benennen wie folgt:
+zu benennen wie folgt:  
 eexcess/  
   wiki  
   ddb  
