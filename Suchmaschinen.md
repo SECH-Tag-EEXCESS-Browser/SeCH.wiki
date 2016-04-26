@@ -15,7 +15,7 @@ aktuell:
 - Faroo
 
 zu benennen wie folgt:  
-<code>
+<pre>
 eexcess/  
   wiki  
   ddb  
@@ -29,4 +29,4 @@ eexcess/
   rijks  
 duckduckgo  
 faroo
-</code>
+</pre>
