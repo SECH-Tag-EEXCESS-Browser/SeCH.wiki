@@ -27,6 +27,6 @@ zu benennen wie folgt:
   kierling  
   rijks  
 duckduckgo  
-faroo
+faroo</pre>
 
 blablabla
