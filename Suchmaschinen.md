@@ -1,4 +1,4 @@
-###aktuell:
+####aktuell:
 
 - EEXCESS
   - Deutsche Digitale Bibliothek
@@ -17,14 +17,14 @@
 - DuckDuckGo
 - Faroo
 
-###nicht mehr verfügbar:
+####nicht mehr verfügbar:
 - EEXCESS
   - Wikipedia.at
   - Wissenmedia
   - Opensearch
   - Kierling  
 
-zu benennen wie folgt:  
+####zu benennen wie folgt:  
 <pre>
 eexcess/    
   ddb  
