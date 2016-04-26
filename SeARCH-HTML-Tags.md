@@ -127,5 +127,5 @@ class Filter {
     func getValues()->[String:AnyObject]{
         return ["mediaType":self.mediaType,"provider":self.provider,"licence":self.licence]
     }
-
+}
 ```
