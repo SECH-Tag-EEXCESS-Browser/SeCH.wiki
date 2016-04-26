@@ -28,5 +28,3 @@ zu benennen wie folgt:
   rijks  
 duckduckgo  
 faroo</pre>
-
-blablabla
