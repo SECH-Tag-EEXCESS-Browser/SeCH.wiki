@@ -1,15 +1,11 @@
 aktuell:
 
 - EEXCESS
-    - Wikipedia.at
   - Deutsche Digitale Bibliothek
   - KIMPortal
   - Mendeley
   - Europeana
-    - Wissenmedia
   - ZBW
-    - Opensearch
-    - Kierling
   - Rijks Museum
   - The National Archives UK
   - CORE.ac.uk
@@ -20,6 +16,13 @@ aktuell:
   - Landesarchiv Kärnten
 - DuckDuckGo
 - Faroo
+
+nicht mehr verfügbar:
+- EEXCESS
+  - Wikipedia.at
+  - Wissenmedia
+  - Opensearch
+  - Kierling  
 
 zu benennen wie folgt:  
 <pre>
