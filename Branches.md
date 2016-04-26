@@ -2,8 +2,8 @@ GitHub Flow siehe: https://guides.github.com/introduction/flow/
 Tutorial im GitHub Desktop: (Menü->Help->Tutorial)
 
 ### Die aktuellen Zweige sind:
-master (der "alte Stand")
-dev-april (pre-cologne Zweig)
+master (der "alte Stand")  
+dev-april (pre-cologne Zweig)  
 dev-may (aktueller Entwicklungs Zweig)
 
 ####geplant: 
