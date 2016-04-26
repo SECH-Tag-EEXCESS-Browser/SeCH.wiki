@@ -76,7 +76,7 @@ oder komplett
 ```
 
 ## Tag
-Der SeARCH Tag schließlich besteht aus allen drei Teilen (soweit vorhanden), dabei wird der SeARCH-Link Teil am stärksten gewichtet.
+Der **komplette** SeARCH Tag schließlich besteht aus allen drei Teilen (soweit vorhanden), dabei wird der SeARCH-Link Teil am stärksten gewichtet.
 
 Dabei akkumulieren die topics und types.
 Die mediaTypes, provider und licences hingegen ersetzen sich mit zunehmender Priorität in Richtung SeARCH-Link.
