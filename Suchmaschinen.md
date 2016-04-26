@@ -24,7 +24,7 @@
   - Opensearch
   - Kierling  
 
-####zu benennen wie folgt:  
+####in den HTML Tags zu benennen wie folgt:  
 <pre>
 eexcess/    
   ddb  
