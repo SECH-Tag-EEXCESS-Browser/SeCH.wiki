@@ -1,7 +1,8 @@
 #####`topic=""`  
 frei wählbarer Begriff, der zur Contentgenerierung verwendet wird.
 ***
-#####`type=""`
+#####`type=""`  
+"person", "location", "organization" oder "misc"
 ***
 #####`mediaType=""`  
 "text", "images", "audio", "video", "3d" oder "unknown"
