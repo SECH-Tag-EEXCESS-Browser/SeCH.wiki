@@ -1,4 +1,3 @@
-### erlaubte Attributwerte:
 #####`topic=""`  
 frei wählbarer Begriff, der zur Contentgenerierung verwendet wird.
 ***
