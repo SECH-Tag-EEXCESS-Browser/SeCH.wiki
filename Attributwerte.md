@@ -3,7 +3,8 @@ frei wählbarer Begriff, der zur Contentgenerierung verwendet wird.
 ***
 #####`type=""`
 ***
-#####`mediaType=""`
+#####`mediaType=""`  
+"text", "images", "audio", "video", "3d" oder "unknown"
 ***
 #####`provider=""`  
 aktuell verfügbare Suchmaschinen:  
