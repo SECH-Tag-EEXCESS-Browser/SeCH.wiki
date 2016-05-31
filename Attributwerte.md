@@ -34,7 +34,7 @@ nicht mehr verfügbar:
   - Opensearch
   - Kierling  
 
-in den HTML Tags zu benennen wie folgt:
+in den HTML Tags zu benennen mit ihrer "SystemID":
 
 "Swissbib"  
 "CORE.ac.uk"  
