@@ -52,7 +52,8 @@ in den HTML Tags zu benennen mit ihrer "systemID":
 "DuckDuckGo"  
 "Faroo"  
 
-FavIcons bekommt man in dem man https://eexcess.joanneum.at/eexcess-privacy-proxy-issuer-1.0-SNAPSHOT/issuer/getPartnerFavIcon?partnerId={systemID} abruft.
+FavIcons für die Eexcess Provider bekommt man in dem man https://eexcess.joanneum.at/eexcess-privacy-proxy-issuer-1.0-SNAPSHOT/issuer/getPartnerFavIcon?partnerId={systemID} abruft.
+(Also nicht für DuckDuckGo und Faroo)
 ***
 #####`licence=""`
 "restricted"  
