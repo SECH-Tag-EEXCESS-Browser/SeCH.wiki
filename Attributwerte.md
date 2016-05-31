@@ -1,10 +1,13 @@
-`topic=""`
-`type=""`
-`mediaType=""`
-`provider=""`
-`licence=""`
-
-####aktuell:
+### erlaubte Attributwerte:
+#####`topic=""`  
+frei wählbarer Begriff, der zur Contentgenerierung verwendet wird.
+***
+#####`type=""`
+***
+#####`mediaType=""`
+***
+#####`provider=""`  
+aktuell verfügbare Suchmaschinen:  
 
 - EEXCESS
   - Deutsche Digitale Bibliothek
@@ -23,14 +26,14 @@
 - DuckDuckGo
 - Faroo
 
-####nicht mehr verfügbar:
+nicht mehr verfügbar:
 - EEXCESS
   - Wikipedia.at
   - Wissenmedia
   - Opensearch
   - Kierling  
 
-####in den HTML Tags zu benennen wie folgt:  
+in den HTML Tags zu benennen wie folgt:  
 <pre>
 eexcess/    
   ddb  
@@ -49,3 +52,5 @@ eexcess/
 duckduckgo  
 faroo
 </pre>
+***
+#####`licence=""`
