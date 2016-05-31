@@ -5,7 +5,7 @@ frei wählbarer Begriff, der zur Contentgenerierung verwendet wird.
 "person", "location", "organization" oder "misc"
 ***
 #####`mediaType=""`  
-"text", "images", "audio", "video", "3d" oder "unknown"
+"text", "image", "audio", "video", "3d", "unknown" oder "other"
 ***
 #####`provider=""`  
 aktuell verfügbare Suchmaschinen:  
