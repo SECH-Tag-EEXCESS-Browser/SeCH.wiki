@@ -22,10 +22,8 @@ aktuell verfügbare Suchmaschinen:
   - Europeana
   - KIMPortal
   - Deutsche Digitale Bibliothek
-
-  - (Dev)Landesarchiv Kärnten
-  - (Dev)Landesarchiv Steiermark
-
+  - (Dev) Landesarchiv Kärnten
+  - (Dev) Landesarchiv Steiermark
 - DuckDuckGo
 - Faroo
 
@@ -36,7 +34,7 @@ nicht mehr verfügbar:
   - Opensearch
   - Kierling  
 
-in den HTML Tags zu benennen wie folgt:  
+in den HTML Tags zu benennen wie folgt:
 
 "Swissbib"  
 "CORE.ac.uk"  
@@ -49,8 +47,6 @@ in den HTML Tags zu benennen wie folgt:
 "Europeana"  
 "KIMPortal"  
 "Deutsche Digitale Bibliothek"  
-
-
 (Dev) "Landesarchiv K\u00c3\u00a4rnten"  
 (Dev) "Landesarchiv Steiermark"  
 "DuckDuckGo"  
