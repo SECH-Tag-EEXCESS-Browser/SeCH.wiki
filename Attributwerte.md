@@ -53,3 +53,8 @@ in den HTML Tags zu benennen wie folgt:
 "Faroo"  
 ***
 #####`licence=""`
+"restricted"  
+"http://www.europeana.eu/rights/out-of-copyright-non-commercial/"  
+"http://creativecommons.org/licenses/by-nc-sa/4.0/"  
+"https://creativecommons.org/licenses/by/3.0/legalcode"  
+"https://creativecommons.org/publicdomain/zero/1.0/"
