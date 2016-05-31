@@ -1,3 +1,9 @@
+`topic=""`
+`type=""`
+`mediaType=""`
+`provider=""`
+`licence=""`
+
 ####aktuell:
 
 - EEXCESS
