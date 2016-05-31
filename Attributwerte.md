@@ -51,6 +51,8 @@ in den HTML Tags zu benennen mit ihrer "systemID":
 (Dev) "Landesarchiv Steiermark"  
 "DuckDuckGo"  
 "Faroo"  
+
+FavIcons bekommt man in dem man https://eexcess.joanneum.at/eexcess-privacy-proxy-issuer-1.0-SNAPSHOT/issuer/getPartnerFavIcon?partnerId={systemID} abruft.
 ***
 #####`licence=""`
 "restricted"  
