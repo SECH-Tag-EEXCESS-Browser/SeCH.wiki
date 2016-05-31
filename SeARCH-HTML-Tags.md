@@ -8,7 +8,7 @@ Jeder Teil eines SeARCH-Tags hat stets das Attribut `topic="text"` wobei "text" 
 
 Die vier optionalen Filter Attribute `type=""`, `mediaType=""`, `provider=""` und `licence=""` dienen der Optimierung der Suchanfrage und anschließenden Antwortauswahl.
 
-toDo: erlaubte Attributwerte
+[erlaubte Attributwerte](Attributwerte)
 
 ## SeARCH-Head
 [optional]
