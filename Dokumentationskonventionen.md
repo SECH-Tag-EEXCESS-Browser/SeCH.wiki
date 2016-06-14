@@ -1,4 +1,4 @@
-Die ***Ordnerstruktur im Ordner Documentation orientiert sich an der ***Gliederung.
+Die +++Ordnerstruktur im Ordner Documentation orientiert sich an der ***Gliederung.
 
 In der Dokumentation.tex entsteht die Gliederung in Teile (\part) und Dateien werden mit \include eingebunden.
 
