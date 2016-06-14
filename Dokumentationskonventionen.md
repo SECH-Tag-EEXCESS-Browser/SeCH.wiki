@@ -2,8 +2,10 @@ Die Ordnerstruktur im Ordner Documentation orientiert sich an der Gliederung.
 
 In der Dokumentation.tex entsteht die Gliederung in Teile (\part) und Dateien werden mit \include eingebunden.
 
+´´´tex
 \part{Teil}  
 \include{Datei}
+´´´
 
 In den eingebundenen Dateien wird untergliedert in:
 
