@@ -23,13 +23,16 @@ In den eingebundenen Dateien wird untergliedert in:
 
 in den inkludierten Dateien können weitere (Unter-)Dateien eingebunden werden mit:
 
+```latex
 \input{(Unter-)Datei}
-
+```
 
 Aufzählungen haben die Form:
 
+```latex
 \begin{enumerate}  
      \item Eine  
      \item kleine  
      \item Aufzählung  
 \end{enumerate}
+```
