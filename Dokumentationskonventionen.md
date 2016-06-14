@@ -7,14 +7,14 @@ In der Dokumentation.tex entsteht die Gliederung in Teile (\part) und Dateien we
 
 In den eingebundenen Dateien wird untergliedert in:
 
-\chapter{Kapitel}
-\section{Abschnitt}
-\subsection{Teilabschnitt}
+\chapter{Kapitel}  
+\section{Abschnitt}  
+\subsection{Teilabschnitt}  
 \subsubsection{Unterteilabschnitt}
 
 % ab hier nur als inhaltlicher Anhaltspunkt, nicht beschreiben was,
 % eher beschreiben, warum es die übergeordnete Komponente gibt.
-\paragraph{Paragraph}
+\paragraph{Paragraph}  
 \subparagraph{Unterparagraph}
 
 in den inkludierten Dateien können weitere (Unter-)Dateien eingebunden werden mit:
