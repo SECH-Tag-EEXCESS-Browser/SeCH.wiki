@@ -13,7 +13,7 @@ In den eingebundenen Dateien wird untergliedert in:
 \subsubsection{Unterteilabschnitt}
 
 % ab hier nur als inhaltlicher Anhaltspunkt, nicht beschreiben was,
-% eher beschreiben, warum es die übergeordnete Komponente gibt.
+% eher beschreiben, warum es die übergeordnete Komponente gibt.  
 \paragraph{Paragraph}  
 \subparagraph{Unterparagraph}
 
@@ -24,8 +24,8 @@ in den inkludierten Dateien können weitere (Unter-)Dateien eingebunden werden m
 
 Aufzählungen haben die Form:
 
-\begin{enumerate}
-     \item Eine
-     \item kleine
-     \item Aufzählung
+\begin{enumerate}  
+     \item Eine  
+     \item kleine  
+     \item Aufzählung  
 \end{enumerate}
