@@ -9,6 +9,7 @@ In der Dokumentation.tex entsteht die Gliederung in Teile (\part) und Dateien we
 
 In den eingebundenen Dateien wird untergliedert in:
 
+```latex
 \chapter{Kapitel}  
 \section{Abschnitt}  
 \subsection{Teilabschnitt}  
@@ -18,6 +19,7 @@ In den eingebundenen Dateien wird untergliedert in:
 % eher beschreiben, warum es die übergeordnete Komponente gibt.  
 \paragraph{Paragraph}  
 \subparagraph{Unterparagraph}
+```
 
 in den inkludierten Dateien können weitere (Unter-)Dateien eingebunden werden mit:
 
