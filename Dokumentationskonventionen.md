@@ -21,7 +21,7 @@ In den eingebundenen Dateien wird untergliedert in:
 \subparagraph{Unterparagraph}
 ```
 
-in den inkludierten Dateien können weitere (Unter-)Dateien eingebunden werden mit:
+In den inkludierten Dateien können weitere (Unter-)Dateien eingebunden werden mit:
 
 ```latex
 \input{(Unter-)Datei}
