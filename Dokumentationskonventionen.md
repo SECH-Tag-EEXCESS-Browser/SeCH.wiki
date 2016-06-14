@@ -1,0 +1,31 @@
+Die Ordnerstruktur im Ordner Documentation orientiert sich an der Gliederung.
+
+In der Dokumentation.tex entsteht die Gliederung in Teile (\part) und Dateien werden mit \include eingebunden.
+
+\part{Teil}
+\include{Datei}
+
+In den eingebundenen Dateien wird untergliedert in:
+
+\chapter{Kapitel}
+\section{Abschnitt}
+\subsection{Teilabschnitt}
+\subsubsection{Unterteilabschnitt}
+
+% ab hier nur als inhaltlicher Anhaltspunkt, nicht beschreiben was,
+% eher beschreiben, warum es die übergeordnete Komponente gibt.
+\paragraph{Paragraph}
+\subparagraph{Unterparagraph}
+
+in den inkludierten Dateien können weitere (Unter-)Dateien eingebunden werden mit:
+
+\input{(Unter-)Datei}
+
+
+Aufzählungen haben die Form:
+
+\begin{enumerate}
+     \item Eine
+     \item kleine
+     \item Aufzählung
+\end{enumerate}
