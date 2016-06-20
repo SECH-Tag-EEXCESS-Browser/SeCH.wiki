@@ -1,13 +1,15 @@
-In der **Dokumentation.tex** entsteht die Gliederung in Teile (\part) und Dateien wurden mit \include eingebunden.
+In der [Dokumentation](https://github.com/SECH-Tag-EEXCESS-Browser/SeCH/blob/dev-may/Dokumentation/Dokumentation.pdf) entsteht die Gliederung in Teile (\part).
+Kapitel wurden mit \include eingebunden.
 
 ```latex
 \part{Teil}  
 \include{Datei}
 ```
 
-In den eingebundenen Dateien wird untergliedert in:
+In den eingebundenen Kapiteln wurde untergliedert in:
 
 ```latex
+%\part{Teil} // zur Orientierung in welchem Dokument-Teil/-Kapitel man sich befindet.
 \chapter{Kapitel}  
 \section{Abschnitt}  
 
