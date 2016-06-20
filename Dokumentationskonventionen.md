@@ -1,4 +1,4 @@
-In der **Dokumentation.tex** entsteht die Gliederung in Teile (\part) und Dateien werden mit \include eingebunden.
+In der **Dokumentation.tex** entsteht die Gliederung in Teile (\part) und Dateien wurden mit \include eingebunden.
 
 ```latex
 \part{Teil}  
@@ -25,7 +25,7 @@ In den eingebundenen Dateien wird untergliedert in:
 \subparagraph{Unterparagraph}
 ```
 
-In den (bereits) inkludierten Dateien können weitere (Unter-)Dateien eingebunden werden mit:
+In den (bereits) inkludierten Dateien wurden weitere (Unter-)Dateien eingebunden mit:
 
 ```latex
 \input{(Unter-)Datei}
