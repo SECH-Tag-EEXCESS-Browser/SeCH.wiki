@@ -9,7 +9,7 @@ Kapitel wurden mit \include eingebunden.
 In den eingebundenen Kapiteln wurde untergliedert in:
 
 ```latex
-%\part{Teil} // zur Orientierung in welchem Dokument-Teil/-Kapitel man sich befindet.
+%\part{Teil} // zur Orientierung in welchem Teil/Kapitel man sich befindet.
 \chapter{Kapitel}  
 \section{Abschnitt}  
 
