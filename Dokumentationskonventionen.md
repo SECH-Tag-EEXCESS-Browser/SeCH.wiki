@@ -15,7 +15,7 @@ In den eingebundenen Kapiteln wurde untergliedert in:
 
 % ab hier (spätestens ab \subsection) ist die Gliederung nur als inhaltlicher
 % Anhaltspunkt gedacht, und es soll nicht beschreiben werden wie, sondern eher
-% warum es die (untergeordnete) Komponente gibt. 
+% warum es die (untergeordnete) Komponente(n) gibt. 
 
 \subsection{Teilabschnitt}  
 \subsubsection{Unterteilabschnitt}
