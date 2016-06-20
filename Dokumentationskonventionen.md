@@ -12,8 +12,8 @@ In den eingebundenen Dateien wird untergliedert in:
 \section{Abschnitt}  
 
 % ab hier (spätestens ab \subsection) ist die Gliederung nur als inhaltlicher
-% Anhaltspunkt gedacht, und es soll nicht beschreiben werden was, sondern eher
-% warum es die übergeordnete Komponente gibt. 
+% Anhaltspunkt gedacht, und es soll nicht beschreiben werden wie, sondern eher
+% warum es die (untergeordnete) Komponente gibt. 
 
 \subsection{Teilabschnitt}  
 \subsubsection{Unterteilabschnitt}
