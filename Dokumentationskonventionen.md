@@ -11,8 +11,9 @@ In den eingebundenen Dateien wird untergliedert in:
 \chapter{Kapitel}  
 \section{Abschnitt}  
 
-% ab hier (oder spätestens \subsubsection)ist die Gliederung nur als inhaltlicher Anhaltspunkt gedacht,
-und es soll nicht beschreiben werden was, sondern eher warum es die übergeordnete Komponente gibt. 
+% ab hier (spätestens ab \subsubsection)ist die Gliederung nur als inhaltlicher
+% Anhaltspunkt gedacht, und es soll nicht beschreiben werden was, sondern eher
+% warum es die übergeordnete Komponente gibt. 
 
 \subsection{Teilabschnitt}  
 \subsubsection{Unterteilabschnitt}
