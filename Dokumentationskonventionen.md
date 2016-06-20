@@ -1,12 +1,14 @@
+**Die Dateien (in den Issues verlinkt) können direkt im Browser bearbeitet werden!**
+
 In der [Dokumentation](https://github.com/SECH-Tag-EEXCESS-Browser/SeCH/blob/dev-may/Dokumentation/Dokumentation.pdf) entsteht die Gliederung in Teile (\part).
 Kapitel wurden mit \include eingebunden.
 
 ```latex
 \part{Teil}  
-\include{Datei}
+\include{Kapitel-Datei}
 ```
 
-In den eingebundenen Kapiteln wurde untergliedert in:
+In den eingebundenen Kapiteln-Dateien wurde untergliedert in:
 
 ```latex
 %\part{Teil} // zur Orientierung in welchem Teil/Kapitel man sich befindet.
@@ -27,10 +29,10 @@ In den eingebundenen Kapiteln wurde untergliedert in:
 \subparagraph{Unterparagraph}
 ```
 
-In den (bereits) inkludierten Dateien wurden weitere (Unter-)Dateien eingebunden mit:
+In den (bereits) inkludierten Kapitel-Dateien wurden weitere Abschnitts-Dateien eingebunden mit:
 
 ```latex
-\input{(Unter-)Datei}
+\input{Abschnitts-Datei}
 ```
 
 Aufzählungen haben die Form:
