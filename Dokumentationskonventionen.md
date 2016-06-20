@@ -17,6 +17,9 @@ In den eingebundenen Dateien wird untergliedert in:
 
 \subsection{Teilabschnitt}  
 \subsubsection{Unterteilabschnitt}
+
+% Bis hier reicht die inhaltliche Gliederung, die folgenden Gliederungspunkte
+% stehen, wenn erforderlich, zur weiteren Untergliederung zur Verfügung.
  
 \paragraph{Paragraph}  
 \subparagraph{Unterparagraph}
