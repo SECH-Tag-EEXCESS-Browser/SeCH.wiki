@@ -10,11 +10,12 @@ In den eingebundenen Dateien wird untergliedert in:
 ```latex
 \chapter{Kapitel}  
 \section{Abschnitt}  
+
+% ab hier (oder spätestens \subsubsection)ist die Gliederung nur als inhaltlicher Anhaltspunkt gedacht,
+und es soll nicht beschreiben werden was, sondern eher warum es die übergeordnete Komponente gibt. 
+
 \subsection{Teilabschnitt}  
 \subsubsection{Unterteilabschnitt}
-
-% ab hier ist die Gliederung nur als inhaltlicher Anhaltspunkt gedacht, und es soll nicht beschreiben werden 
-% was, eher warum es die übergeordnete Komponente gibt. 
  
 \paragraph{Paragraph}  
 \subparagraph{Unterparagraph}
