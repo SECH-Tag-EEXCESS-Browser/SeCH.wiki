@@ -1,5 +1,3 @@
-Die **Ordnerstruktur** im Ordner Documentation orientiert sich an der **Gliederung**.
-
 In der **Dokumentation.tex** entsteht die Gliederung in Teile (\part) und Dateien werden mit \include eingebunden.
 
 ```latex
@@ -15,8 +13,9 @@ In den eingebundenen Dateien wird untergliedert in:
 \subsection{Teilabschnitt}  
 \subsubsection{Unterteilabschnitt}
 
-% ab hier nur als inhaltlicher Anhaltspunkt, nicht beschreiben was,
-% eher beschreiben, warum es die übergeordnete Komponente gibt.  
+% ab hier ist die Gliederung nur als inhaltlicher Anhaltspunkt gedacht, und es soll nicht beschreiben werden 
+% was, eher warum es die übergeordnete Komponente gibt. 
+ 
 \paragraph{Paragraph}  
 \subparagraph{Unterparagraph}
 ```
