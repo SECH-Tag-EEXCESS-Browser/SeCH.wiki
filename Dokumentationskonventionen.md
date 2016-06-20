@@ -11,7 +11,7 @@ In den eingebundenen Dateien wird untergliedert in:
 \chapter{Kapitel}  
 \section{Abschnitt}  
 
-% ab hier (spätestens ab \subsection)ist die Gliederung nur als inhaltlicher
+% ab hier (spätestens ab \subsection) ist die Gliederung nur als inhaltlicher
 % Anhaltspunkt gedacht, und es soll nicht beschreiben werden was, sondern eher
 % warum es die übergeordnete Komponente gibt. 
 
