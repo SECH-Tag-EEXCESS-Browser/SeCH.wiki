@@ -1,5 +1,10 @@
 **Die Dateien (in den Issues verlinkt) können direkt im Browser bearbeitet werden!**
 
+**ACHTUNG!**
+Anführungsstriche sind wie folgt zu schreiben:
+- linker Anführungsstrich: \lgqq\xspace (für left german doublequote)
+- rechter Anführungsstrich: \rgqq\xspace (für right german doublequote)
+
 In der [Dokumentation](https://github.com/SECH-Tag-EEXCESS-Browser/SeCH/blob/dev-may/Dokumentation/Dokumentation.pdf) entsteht die Gliederung in Teile (\part).
 Kapitel wurden mit \include eingebunden.
 
