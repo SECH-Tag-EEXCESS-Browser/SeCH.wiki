@@ -44,3 +44,25 @@ Aufzählungen haben die Form:
      \item Aufzählung  
 \end{enumerate}
 ```
+
+Listen haben die Form:
+
+```latex
+\begin{itemize}
+     \item Eine  
+     \item kleine  
+     \item Liste  
+\end{itemize}
+```
+Bilder werden eingefügt mit:
+
+```latex
+\includegraphics[height=0.1\textheight]{Bild.png}
+% um relativ zur Textgröße zu sein
+% oder
+\includegraphics[width=2.5cm]{Bild.png}
+% um eine bestimmte Breite zu haben
+% oder
+\includegraphics[scale=0.5]{Bild.png}
+% um eine bestimmte Skalierung (in Bezug auf die Originalgröße) zu haben.
+```
