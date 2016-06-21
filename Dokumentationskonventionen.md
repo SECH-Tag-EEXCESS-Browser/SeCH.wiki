@@ -67,5 +67,5 @@ Bilder werden eingefügt mit:
 % um eine bestimmte Skalierung (in Bezug auf die Originalgröße) zu haben.
 %
 % es ist ausserdem noch möglich [height=\textheight] oder [width=\textwidth]
-% zu verwenden.
+% zu verwenden. In Bezug auf Textbreite/-höhe auf der Seite.
 ```
