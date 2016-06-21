@@ -2,8 +2,8 @@
 
 **ACHTUNG!**
 Anführungsstriche sind wie folgt zu schreiben:
-- linker Anführungsstrich: \glqq (für left german doublequote)
-- rechter Anführungsstrich: \grqq\xspace (für right german doublequote)
+- linker Anführungsstrich: \glqq Wort… (für left german doublequote)
+- rechter Anführungsstrich: …Wort\grqq\xspace (für right german doublequote)
 
 In der [Dokumentation](https://github.com/SECH-Tag-EEXCESS-Browser/SeCH/blob/dev-may/Dokumentation/Dokumentation.pdf) entsteht die Gliederung in Teile (\part).
 Kapitel wurden mit \include eingebunden.
