@@ -65,5 +65,6 @@ Bilder werden eingefügt mit:
 % oder
 \includegraphics[scale=0.5]{Bild.png}
 % um eine bestimmte Skalierung (in Bezug auf die Originalgröße) zu haben.
-% es ist ausserdem noch möglich [height=\textheight] oder [width=\textwidth] zu verwenden.
+% es ist ausserdem noch möglich [height=\textheight] oder [width=\textwidth]
+% zu verwenden.
 ```
