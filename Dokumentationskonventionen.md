@@ -98,7 +98,14 @@ Der Verweis lässt sich später referenzieren mit z.B.:
 Bitte beachtet auch die Unterschiede zwischen den **drei**(von 5) verschiedenen Bindestrichen die LaTeX implementiert:
 
 * - => Viertelgeviertstrich (Bindestrich, Trennstrich)
-* -- => Halbgeviertstrich (Gedankenstrich, Bis-Strich und Streckenstrich) auch bei Geldbeträgen
+* -- => Halbgeviertstrich (Gedankenstrich, Bis-Strich und Streckenstrich) z.B: Geldbeträge
 * --- => Geviertstrich (Spiegelstrich/Tabellenstrich) juristische Texte, im deutschen selten
 
 Um zusammengesetzte Worte bei Bedarf dynamisch trennen zu können benutzt man "= im Trenn"=wort
+
+```latex
+-
+--
+---
+Trenn"=wort
+```
