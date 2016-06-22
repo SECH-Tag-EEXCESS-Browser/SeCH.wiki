@@ -100,7 +100,7 @@ Bitte beachtet auch die Unterschiede zwischen den **vier**(von 5) verschiedenen 
 * -      => Bindestrich-Minus (ersetzt den Viertelgeviertstrich(das Divis),Bindestrich, Trennstrich)
 * --     => Halbgeviertstrich (Gedankenstrich, Bis-Strich und Streckenstrich) z.B: Geldbeträge
 * ---    => Geviertstrich (Spiegelstrich/Tabellenstrich) juristische Texte, im deutschen selten
-* \minus => Minus
+* \minus => Minuszeichen
 
 Um zusammengesetzte Worte bei Bedarf dynamisch trennen zu können benutzt man "=  
 => Trenn"=wort
