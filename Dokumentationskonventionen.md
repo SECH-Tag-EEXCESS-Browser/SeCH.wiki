@@ -74,3 +74,21 @@ Bilder werden eingefügt mit:
 % es ist ausserdem noch möglich [height=\textheight] oder [width=\textwidth]
 % zu verwenden. In Bezug auf Textbreite/-höhe auf der Seite.
 ```
+
+Bitte verwendet Bildunterschriften, z.B. in der Form:
+
+```latex
+\begin{figure}[h]
+	\centering
+	\includegraphics[width=\textwidth]{Bild.png}
+	\caption[Kurzeintrag]{Beschreibung}
+	\label{fig:Verweis}
+\end{figure}
+```
+Der Verweis lässt sich später referenzieren mit z.B.:
+
+```latex
+\ref{fig:Verweis}
+% oder
+\pageref{fig:Verweis}
+```
