@@ -99,6 +99,6 @@ Bitte beachtet auch die Unterschiede zwischen den **drei**(von 5) verschiedenen 
 
 * - => Viertelgeviertstrich (Bindestrich, Trennstrich)
 * -- => Halbgeviertstrich (Gedankenstrich, Bis-Strich und Streckenstrich) auch bei Geldbeträgen
-* --- => Geviertstrich (Spiegelstrich/langer Gedankenstrich) im deutschen selten
+* --- => Geviertstrich (Spiegelstrich/Tabellenstrich) juristische Texte, im deutschen selten
 
 Um zusammengesetzte Worte bei Bedarf dynamisch trennen zu können benutzt man "= im Trenn"=wort
