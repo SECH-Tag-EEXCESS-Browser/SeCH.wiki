@@ -95,11 +95,12 @@ Der Verweis lässt sich später referenzieren mit z.B.:
 \pageref{fig:Verweis}
 ```
 
-Bitte beachtet auch die Unterschiede zwischen den **drei**(von 5) verschiedenen Bindestrichen die LaTeX implementiert:
+Bitte beachtet auch die Unterschiede zwischen den **vier**(von 5) verschiedenen Bindestrichen die LaTeX implementiert:
 
-* - => Viertelgeviertstrich (Bindestrich, Trennstrich)
-* -- => Halbgeviertstrich (Gedankenstrich, Bis-Strich und Streckenstrich) z.B: Geldbeträge
-* --- => Geviertstrich (Spiegelstrich/Tabellenstrich) juristische Texte, im deutschen selten
+* -      => Bindestrich-Minus (ersetzt den Viertelgeviertstrich,Bindestrich, Trennstrich)
+* --     => Halbgeviertstrich (Gedankenstrich, Bis-Strich und Streckenstrich) z.B: Geldbeträge
+* ---    => Geviertstrich (Spiegelstrich/Tabellenstrich) juristische Texte, im deutschen selten
+* \minus => Minus
 
 Um zusammengesetzte Worte bei Bedarf dynamisch trennen zu können benutzt man "=  
 => Trenn"=wort
