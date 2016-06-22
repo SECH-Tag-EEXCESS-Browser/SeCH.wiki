@@ -5,6 +5,8 @@ Anführungsstriche sind wie folgt zu schreiben:
 - linker Anführungsstrich: \glqq Wort… (für left german doublequote)
 - rechter Anführungsstrich: …Wort\grqq\xspace (für right german doublequote)
 
+**edit**: da wir das Paket ngerman verwenden geht dies auch "einfacher" mit **"`**Wort**"'**
+
 In der [Dokumentation](https://github.com/SECH-Tag-EEXCESS-Browser/SeCH/blob/dev-may/Dokumentation/Dokumentation.pdf) entsteht die Gliederung in Teile (\part).
 Kapitel wurden mit \include eingebunden.
 
@@ -92,3 +94,11 @@ Der Verweis lässt sich später referenzieren mit z.B.:
 % oder
 \pageref{fig:Verweis}
 ```
+
+Bitte beachtet auch die Unterschiede zwischen den **drei**(von 5) verschiedenen Bindestrichen die LaTeX implementiert:
+
+* - => Viertelgeviertstrich (Bindestrich, Trennstrich)
+* -- => Halbgeviertstrich (Gedankenstrich, Bis-Strich und Streckenstrich) auch bei Geldbeträgen
+* --- => Geviertstrich (Spiegelstrich/langer Gedankenstrich) im deutschen selten
+
+Um zusammengesetzte Worte bei Bedarf dynamisch trennen zu können benutzt man "= im Trenn"=wort
