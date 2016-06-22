@@ -97,7 +97,7 @@ Der Verweis lässt sich später referenzieren mit z.B.:
 
 Bitte beachtet auch die Unterschiede zwischen den **vier**(von 5) verschiedenen Bindestrichen die LaTeX implementiert:
 
-* -      => Bindestrich-Minus (ersetzt den Viertelgeviertstrich,Bindestrich, Trennstrich)
+* -      => Bindestrich-Minus (ersetzt den Viertelgeviertstrich(das Divis),Bindestrich, Trennstrich)
 * --     => Halbgeviertstrich (Gedankenstrich, Bis-Strich und Streckenstrich) z.B: Geldbeträge
 * ---    => Geviertstrich (Spiegelstrich/Tabellenstrich) juristische Texte, im deutschen selten
 * \minus => Minus
