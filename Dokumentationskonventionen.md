@@ -1,6 +1,9 @@
 **Die Dateien (in den Issues verlinkt) können direkt im Browser bearbeitet werden!**
 
 **ACHTUNG!**
+\SECH und \SEARCH bitte nicht in der Definition von einem label (also im \label-Kommando) verwenden
+
+**ACHTUNG!**
 Anführungsstriche sind wie folgt zu schreiben:
 - linker Anführungsstrich: \glqq Wort… (für left german doublequote)
 - rechter Anführungsstrich: …Wort\grqq\xspace (für right german doublequote)
