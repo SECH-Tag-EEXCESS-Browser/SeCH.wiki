@@ -108,10 +108,15 @@ Es gilt generell Umbrüche zu vermeiden. Wenn man einen Gedanken inhaltlich abge
 
 ```latex
 \newline % vergleichbar \newpage
-% bewirkt einen Zeilenumbruch innerhalb eines Abschnitts, das ist typographisch eigentlich nicht wünschenswert und sollte vermieden werden.
+% bewirkt einen Zeilenumbruch innerhalb eines Abschnitts, das ist typographisch
+% eigentlich nicht wünschenswert und sollte vermieden werden.
 
-\\ % nicht wirklich definiert, macht etwas ähnliches, wie \newline wir aber an verschiedenen Stellen unterschiedlich interpretiert. Sollte \nweline vorgezogen werden, wir vermeiden jedoch auch \\
+\\ % nicht wirklich definiert, macht etwas ähnliches, wie \newline wir aber an 
+% verschiedenen Stellen unterschiedlich interpretiert. Sollte \nweline vorgezogen
+% werden, wir vermeiden jedoch auch \\
 
 \linebreak[0-4] % vergleichbar \pagebreak
-% beendet den Absatz und bricht die Zeile um, vergleichbar einer Leerzeile. Dies ist die zu bbevorzugende Variante. Die Parameter 0 - 4 stehen aufsteigend für die "Dringlichkeit" genau hier einen Zeilenumbruch zu machen.
+% beendet den Absatz und bricht die Zeile um, vergleichbar einer Leerzeile. Dies
+% ist die zu bbevorzugende Variante. Die Parameter 0 - 4 stehen aufsteigend für
+% die "Dringlichkeit" genau hier einen Zeilenumbruch zu machen.
 ```
