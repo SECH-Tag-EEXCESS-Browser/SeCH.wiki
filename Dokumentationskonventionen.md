@@ -3,6 +3,8 @@
 **ACHTUNG!**
 \SECH und \SEARCH bitte nicht in der Definition von einem label (also im \label-Kommando) verwenden
 
+**ACHTUNG** Unterstriche müssen escaped werden! -> \_
+
 **ACHTUNG!**
 Anführungsstriche sind wie folgt zu schreiben:
 - linker Anführungsstrich: \glqq Wort… (für left german doublequote)
@@ -64,6 +66,7 @@ Listen haben die Form:
      \item Liste  
 \end{itemize}
 ```
+
 Bilder werden eingefügt mit:
 
 ```latex
@@ -85,17 +88,9 @@ Bitte verwendet Bildunterschriften, z.B. in der Form:
 ```latex
 \begin{figure}[h]
 	\centering
-	\includegraphics[width=\textwidth]{Bild.png}
+	\includegraphics[width=\textwidth]{Bild}
 	\caption[Kurzeintrag]{Beschreibung}
-	\label{fig:Verweis}
 \end{figure}
-```
-Der Verweis lässt sich später referenzieren mit z.B.:
-
-```latex
-\ref{fig:Verweis}
-% oder
-\pageref{fig:Verweis}
 ```
 
 Bitte beachtet auch die Unterschiede zwischen den **vier**(von 5) verschiedenen Bindestrichen die LaTeX implementiert:
@@ -107,3 +102,16 @@ Bitte beachtet auch die Unterschiede zwischen den **vier**(von 5) verschiedenen 
 
 Um zusammengesetzte Worte bei Bedarf dynamisch trennen zu können benutzt man "=  
 => Trenn"=wort
+
+Umbrüche:
+Es gilt generell Umbrüche zu vermeiden. Wenn man einen Gedanken inhaltlich abgeschlossen hat macht man am besten einen Absatz. Möchte man doch umbrechen kann man folgende drei Möglichkeiten nutzen:
+
+```latex
+\newline % vergleichbar \newpage
+% bewirkt einen Zeilenumbruch innerhalb eines Abschnitts, das ist typographisch eigentlich nicht wünschenswert und sollte vermieden werden.
+
+\\ % nicht wirklich definiert, macht etwas ähnliches, wie \newline wir aber an verschiedenen Stellen unterschiedlich interpretiert. Sollte \nweline vorgezogen werden, wir vermeiden jedoch auch \\
+
+\linebreak[0-4] % vergleichbar \pagebreak
+% beendet den Absatz und bricht die Zeile um, vergleichbar einer Leerzeile. Dies ist die zu bbevorzugende Variante. Die Parameter 0 - 4 stehen aufsteigend für die "Dringlichkeit" genau hier einen Zeilenumbruch zu machen.
+```
