@@ -107,7 +107,8 @@ Umbrüche:
 Es gilt generell Umbrüche zu vermeiden. Wenn man einen Gedanken inhaltlich abgeschlossen hat macht man am besten einen Absatz. Möchte man doch umbrechen kann man folgende drei Möglichkeiten nutzen:
 
 ```latex
-\newline % vergleichbar \newpage
+\newline % vergleichbar
+\newpage
 % bewirkt einen Zeilenumbruch innerhalb eines Abschnitts, das ist typographisch
 % eigentlich nicht wünschenswert und sollte vermieden werden.
 
@@ -115,7 +116,8 @@ Es gilt generell Umbrüche zu vermeiden. Wenn man einen Gedanken inhaltlich abge
 % verschiedenen Stellen unterschiedlich interpretiert. Sollte \nweline vorgezogen
 % werden, wir vermeiden jedoch auch \\
 
-\linebreak[0-4] % vergleichbar \pagebreak
+\linebreak[0-4] % vergleichbar
+\pagebreak
 % beendet den Absatz und bricht die Zeile um, vergleichbar einer Leerzeile. Dies
 % ist die zu bbevorzugende Variante. Die Parameter 0 - 4 stehen aufsteigend für
 % die "Dringlichkeit" genau hier einen Zeilenumbruch zu machen.
