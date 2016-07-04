@@ -117,7 +117,7 @@ Es gilt generell Umbrüche zu vermeiden. Wenn man einen Gedanken inhaltlich abge
 % werden, wir vermeiden jedoch auch \\
 
 \linebreak[0-4] % vergleichbar
-\pagebreak
+\pagebreak[0-4]
 % beendet den Absatz und bricht die Zeile um, vergleichbar einer Leerzeile. Dies
 % ist die zu bbevorzugende Variante. Die Parameter 0 - 4 stehen aufsteigend für
 % die "Dringlichkeit" genau hier einen Zeilenumbruch zu machen.
